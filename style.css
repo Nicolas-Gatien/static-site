@@ -115,10 +115,12 @@ li:has(> .newsletter-link) {
     transition: all ease-in-out 0.05s;
 }
 
-
+.banner {
+    margin-top: 22px;
+    margin-bottom: 12px;
+}
 
 .heading-div {
-    margin-top: 22px;
     display: flex;
     align-items: center;
     transition: gap ease-in-out 0.05s;

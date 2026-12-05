@@ -225,3 +225,63 @@ pre {
     transform: scale(1.2);
     color: red;
 }
+
+.daily-update {
+    display: flex;
+    position:relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.daily-update > p {
+    position: absolute;
+    bottom: 5%;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.595);
+    color: white;
+    padding: 5px;
+}
+
+.project-writeup {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.project-writeup > .icon-container {
+    height: 32px;
+    width: 32px;
+    transition: all 0.03s ease-in-out;
+}
+
+.project-writeup > .icon-container:hover {
+   transform: scale(3);
+}
+.project-writeup > .icon-container > img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 3px;
+}
+
+.project-writeup > .text-container {
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.project-writeup > .text-container > p {
+    padding: 0px;
+    margin: 0px;
+}
+
+.project-writeup > .text-container > .date {
+    opacity: 0.5;
+}
+
+.writeups-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
